@@ -9,3 +9,5 @@ Version 1 was released July 3, 2023. The next task will be adding a custom chart
 7/4/23 V1.1 Live DOM Rendering - Fixed issue where cloud ceiling would remain on display even when value had been set to null. Added airport background to more clearly display wind heading in relation to the landing area.
 
 7/5/23 V1.2 Arrow Functionality - Fixed issue where arrow would rotate completed when wind switched from 180 to 190. Refactored and cleaned up code.
+
+7/5/23 V1.3 Compass - Added compass rose to background for extra clarity on image orientation.
