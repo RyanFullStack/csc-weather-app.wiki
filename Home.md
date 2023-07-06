@@ -11,3 +11,5 @@ Version 1 was released July 3, 2023. The next task will be adding a custom chart
 7/5/23 V1.2 Arrow Functionality - Fixed issue where arrow would rotate completed when wind switched from 180 to 190. Refactored and cleaned up code.
 
 7/5/23 V1.3 Compass - Added compass rose to background for extra clarity on image orientation.
+
+7/6/23 V2.0 Gust Chart and Webcam - Added 30 mins previous weather data for live gust chart, Added Webcam to main menu.
