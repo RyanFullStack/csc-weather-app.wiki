@@ -17,3 +17,5 @@ Version 1 was released July 3, 2023. The next task will be adding a custom chart
 7/7/23 V2.0 Live and Posted - Sent update to users
 
 7/11/23 V2.1 Added Manifest Link and received official Skydive CSC link -- app.skydivecsc.com
+
+7/11/23 V2.2 Added Live Wind Aloft Data
