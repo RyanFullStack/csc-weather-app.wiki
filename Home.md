@@ -15,3 +15,5 @@ Version 1 was released July 3, 2023. The next task will be adding a custom chart
 7/6/23 V2.0 Gust Chart and Webcam - Added 30 mins previous weather data for live gust chart, Added Webcam to main menu.
 
 7/7/23 V2.0 Live and Posted - Sent update to users
+
+7/11/23 V2.1 Added Manifest Link and received official Skydive CSC link -- app.skydivecsc.com
