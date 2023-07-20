@@ -21,3 +21,5 @@ Version 1 was released July 3, 2023.
 7/11/23 V2.2 Added Live Wind Aloft Data
 
 7/17/23 V2.3 Added New Arrow and Links for Live audio and Whatsapp group
+
+7/19/23 V2.4 Added color theming to Gust and Aloft Chart. Implemented Hour/Min instead of Min/Sec in gust chart.
