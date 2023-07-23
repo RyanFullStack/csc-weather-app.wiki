@@ -25,3 +25,5 @@ Version 1 was released July 3, 2023.
 7/19/23 V2.4 Added color theming to Gust and Aloft Chart. Implemented Hour/Min instead of Min/Sec in gust chart.
 
 7/19/23 V2.4.2 Added rotating arrow for winds aloft
+
+7/22/23 V2.5 Made NavLink buttons user friendly and theme dependent. Added Live/Forecast status to Header.
