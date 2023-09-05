@@ -27,3 +27,5 @@ Version 1 was released July 3, 2023.
 7/19/23 V2.4.2 Added rotating arrow for winds aloft
 
 7/22/23 V2.5 Made NavLink buttons user friendly and theme dependent. Added Live/Forecast status to Header.
+
+9/5/23 V3.0 Added detailed view. Added live student wind hold indicator with details. Implemented Windy Weather Radar. Fixed various bugs. Fixed spacing on mobile and tablets. Updated CSS. 
