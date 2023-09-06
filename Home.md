@@ -35,3 +35,5 @@ Version 1 was released July 3, 2023.
 9/5/23 V3.2 Switching to Celsius now switches all Feet measurements to Meters
 
 9/6/23 V3.3 Added Max Speed prev 30 Mins and fixed Weather Hold only showing for gusts
+
+9/6/23 V3.4 Added data when density altitude return null indicating it's same as field elevation.
