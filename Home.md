@@ -33,3 +33,5 @@ Version 1 was released July 3, 2023.
 9/5/23 V3.1 Added Dropzone Wind Hold, Updated Student Hold, added easter eggs for very bad weather.
 
 9/5/23 V3.2 Switching to Celsius now switches all Feet measurements to Meters
+
+9/6/23 V3.3 Added Max Speed prev 30 Mins and fixed Weather Hold only showing for gusts
