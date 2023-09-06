@@ -36,4 +36,4 @@ Version 1 was released July 3, 2023.
 
 9/6/23 V3.3 Added Max Speed prev 30 Mins and fixed Weather Hold only showing for gusts
 
-9/6/23 V3.4 Added data when density altitude return null indicating it's same as field elevation.
+9/6/23 V3.4 Added data when density altitude return null indicating it's same as field elevation. Fixed Metar Descriptor undefined issue.
