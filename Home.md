@@ -39,3 +39,5 @@ Version 1 was released July 3, 2023.
 9/6/23 V3.4 Added data when density altitude return null indicating it's same as field elevation. Fixed Metar Descriptor undefined issue.
 
 9/8/23 V4.0 Added Me Functionality where users can define their own values for safety decisions.
+
+10/2/23 v5.0 Backend Created for logging in secure users and setting customer parameters.
