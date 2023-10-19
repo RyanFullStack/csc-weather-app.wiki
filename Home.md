@@ -43,3 +43,7 @@ Version 1 was released July 3, 2023.
 10/2/23 v5.0 Backend Created for logging in secure users and setting customer parameters.
 
 10/7/23 v5.3 Loading area display, CSS and 100% functionality for logic.
+
+10/12/23 v5.4 Added Weather Hold to Backend, included weatherType
+
+10/18/23 v5.5 Added Beer Light Feature, Front and Back Facing
